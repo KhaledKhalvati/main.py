@@ -1,0 +1,651 @@
+title,genre,platform,release_year,publisher,price_usd,units_sold_thousands,critic_score,user_score
+Quantum Drift II,RPG,PC,2020,Bitfork Studios,9.99,404.5,84,10
+Lunar Drift,Shooter,PC,2016,Hexa Interactive,0,88.5,77,7.6
+Neon Arena,Cozy Sim,Mobile,2020,Paperlantern,69.99,140.4,77,7.8
+Moss Tactics II,Cozy Sim,PC,2012,Hexa Interactive,19.99,10.0,52,6.2
+Velvet Arena,RPG,Handheld,2023,Hexa Interactive,4.99,95.6,57,5.8
+Turbo Tactics,Sports,Mobile,2016,Gloomberry,59.99,130.4,72,7.2
+Pixel Quest II,Sports,Handheld,2017,Hexa Interactive,19.99,73.5,53,5.3
+Pixel Kingdom,Sports,Console,2018,Northwind Games,4.99,72.6,64,7.3
+Iron Outpost: Origins,Cozy Sim,Console,2012,Bitfork Studios,29.99,18.9,51,6.0
+Velvet Party,Platformer,PC,2018,Hexa Interactive,4.99,80.6,59,5.0
+Cloud Quest,RPG,Mobile,2022,Tiny Comet,39.99,285.6,66,7.6
+Echo Legends 3,Strategy,Mobile,2019,Bitfork Studios,39.99,89.5,93,7.8
+Ember Quest,Racing,Handheld,2019,Hexa Interactive,29.99,191.2,90,10
+Frost Legends,Platformer,Mobile,2013,Tiny Comet,9.99,102.9,81,7.6
+Moss Outpost II,Puzzle,Console,2012,Northwind Games,69.99,38.0,85,7.7
+Star Quest II,Platformer,Handheld,2019,Tiny Comet,9.99,234.3,80,6.7
+Quantum Kingdom: Origins,Puzzle,Handheld,2024,Paperlantern,29.99,30.5,65,6.0
+Turbo Tactics II,Cozy Sim,Mobile,2013,Bitfork Studios,59.99,33.1,80,8.4
+Star Outpost II,Platformer,PC,2023,Tiny Comet,19.99,67.3,70,6.9
+Velvet Royale,Cozy Sim,PC,2017,Paperlantern,69.99,59.7,71,6.6
+Moss Legends,RPG,Mobile,2025,Gloomberry,69.99,107.9,72,7.1
+Quantum Legends 3,Platformer,Console,2021,Northwind Games,4.99,134.6,86,7.5
+Neon Quest 3,Platformer,PC,2021,Tiny Comet,19.99,177.7,85,7.3
+Ember Farm: Origins,Puzzle,PC,2014,Bitfork Studios,59.99,109.6,91,8.2
+Ember Arena II,Strategy,Handheld,2019,Northwind Games,39.99,43.7,55,5.5
+Lunar Valley,Racing,Handheld,2018,Hexa Interactive,39.99,32.7,,5.1
+Frost Kingdom II,Cozy Sim,Handheld,2018,Hexa Interactive,39.99,28.1,57,5.9
+Star Rush II,Shooter,PC,2016,Hexa Interactive,19.99,255.8,75,9.1
+Iron Tactics: Origins,RPG,Mobile,2025,Hexa Interactive,39.99,256.8,85,8.4
+Moss Royale,Puzzle,Console,2023,Gloomberry,29.99,141.1,,8.0
+Pixel Farm: Origins,Shooter,Console ,2020,Hexa Interactive,69.99,131.5,69,8.0
+Ember Outpost,Cozy Sim,PC,2019,Northwind Games,0,40.2,61,7.3
+Quantum Valley II,Shooter,Console,2019,Hexa Interactive,39.99,315.3,98,7.8
+Turbo Farm 3,Shooter,Console,2020,Tiny Comet,4.99,255.4,76,7.0
+Pixel Kingdom: Origins,Cozy Sim,Console,2025,Gloomberry,0,312.2,76,7.0
+Star Drift: Origins,Cozy Sim,Console,2018,Tiny Comet,4.99,,80,7.6
+Turbo Royale,Cozy Sim,Handheld,2024,Gloomberry,4.99,153.7,73,6.3
+Shadow Farm,Puzzle,PC,2022,Gloomberry,29.99,49.7,70,6.3
+Crystal Saga 3,Battle Royale,Handheld,2024,Paperlantern,39.99,548.1,72,7.6
+Neon Kingdom II,Sports,Mobile,2021,Bitfork Studios,59.99,261.8,83,8.7
+Quantum Royale,Platformer,Console,2024,Northwind Games,0,69.7,62,6.7
+Echo Outpost II,Battle Royale,Handheld,2025,Northwind Games,59.99,2338.8,83,8.9
+Iron Royale,Shooter,Handheld,2015,Tiny Comet,39.99,217.1,73,7.4
+Quantum Quest,Racing,PC,2018,Paperlantern,9.99,65.2,72,5.8
+Neon Arena: Origins,Battle Royale,Console,2021,Gloomberry,69.99,500.7,77,8.9
+Ember Odyssey II,Racing,Handheld,2022,Northwind Games,39.99,61.8,76,7.7
+Neon Party: Origins,Battle Royale,Mobile,2019,Northwind Games,69.99,141.7,58,5.4
+Neon Valley,Puzzle,PC,2022,Hexa Interactive,0,35.6,77,8.4
+Quantum Saga II,Battle Royale,PC,2017,Tiny Comet,39.99,,81,6.9
+Neon Drift 3,Puzzle,Console,2020,Hexa Interactive,39.99,118.8,82,8.0
+Turbo Farm II,Shooter,Console,2020,Tiny Comet,39.99,184.9,90,9.8
+Cloud Rush,Platformer,Mobile,2022,Tiny Comet,4.99,53.5,79,9.0
+Star Royale: Origins,Sports,Mobile,2016,Gloomberry,39.99,197.3,73,7.7
+Quantum Valley: Origins,Strategy,Handheld,2021,Hexa Interactive,59.99,,88,9.5
+Turbo Valley,RPG,Handheld,2012,Northwind Games,29.99,212.2,,6.6
+Velvet Outpost: Origins,RPG,Handheld,2014,Tiny Comet,4.99,194.2,93,8.7
+Shadow Royale,Cozy Sim,PC,2023,Northwind Games,59.99,209.6,59,5.4
+Velvet Rush,Platformer,Console,2015,Paperlantern,69.99,112.2,73,5.7
+Neon Odyssey: Origins,Racing,Handheld,2014,Gloomberry,9.99,186.8,81,7.5
+Shadow Rush,Sports,Console,2020,Gloomberry,4.99,,76,6.8
+Iron Island,Shooter,Mobile,2018,Northwind Games,39.99,233.0,,7.6
+Iron Legends,Battle Royale,Mobile,2022,Bitfork Studios,19.99,471.8,76,7.9
+Lunar Saga,Strategy,pc,2014,Tiny Comet,9.99,90.4,79,8.5
+Star Odyssey,Sports,Mobile,2017,Bitfork Studios,4.99,235.2,,7.9
+Frost Royale II,Strategy,Mobile,2015,Bitfork Studios,39.99,55.6,57,4.7
+Echo Rush,Cozy Sim,Console,2020,Gloomberry,69.99,158.3,85,7.8
+Pixel Tactics,Cozy Sim,Console,2025,Bitfork Studios,69.99,732.6,66,4.9
+Ember Kingdom,Strategy,Handheld,2017,Hexa Interactive,4.99,65.5,71,7.8
+Moss Kingdom,Puzzle,Mobile,2025,Northwind Games,9.99,182.1,93,9.0
+Shadow Tactics,Puzzle,PC,2022,Bitfork Studios,39.99,41.6,59,5.3
+Cloud Party II,Sports,Console,2019,Tiny Comet,19.99,80.3,61,5.2
+Crystal Party,Sports,Console,2015,Hexa Interactive,4.99,137.5,75,9.3
+Iron Drift 3,Sports,Mobile,2017,Paperlantern,19.99,144.5,75,7.9
+Crystal Valley,Shooter,Handheld,2017,Bitfork Studios,0,275.8,67,7.1
+Shadow Kingdom: Origins,Strategy,PC,2025,Tiny Comet,29.99,71.9,74,9.3
+Ember Island II,Strategy,Mobile,2023,Paperlantern,19.99,59.3,74,6.7
+Echo Quest: Origins,Sports,PC,2013,Gloomberry,4.99,182.5,75,9.4
+Frost Tactics,Racing,Handheld,2023,Gloomberry,39.99,139.7,85,9.5
+Shadow Arena II,Racing,PC,2016,Paperlantern,9.99,59.6,59,4.8
+Velvet Arena: Origins,Battle Royale,Handheld,2018,Hexa Interactive,19.99,191.8,76,6.6
+Moss Odyssey,Racing,Mobile,2021,Paperlantern,69.99,68.1,71,8.1
+Shadow Odyssey: Origins,Strategy,Handheld,2016,Tiny Comet,69.99,176.9,96,10
+Iron Arena 3,Battle Royale,Handheld,2019,Gloomberry,39.99,243.9,64,6.1
+Echo Farm 3,Puzzle,Handheld,2024,Hexa Interactive,69.99,30.8,61,5.6
+Moss Rush 3,Shooter,Console,2020,Hexa Interactive,69.99,223.7,69,5.2
+Frost Outpost,Shooter,Mobile,2019,Bitfork Studios,69.99,185.5,83,7.3
+Quantum Valley,Battle Royale,Console,2020,Northwind Games,9.99,322.3,67,7.7
+Velvet Drift 3,Sports,Console,2017,Northwind Games,19.99,212.8,67,6.2
+Star Saga,Cozy Sim,Console ,2018,Tiny Comet,0,159.6,88,8.1
+Velvet Farm 3,Cozy Sim,Handheld,2021,Tiny Comet,4.99,50.7,52,5.5
+Lunar Rush II,Strategy,PC,2019,Northwind Games,39.99,42.4,60,5.3
+Star Rush,Platformer,Mobile,2016,Hexa Interactive,9.99,48.5,58,5.3
+Neon Tactics: Origins,Puzzle,PC,2012,Hexa Interactive,39.99,38.6,69,6.1
+Moss Quest 3,Platformer,Mobile,2015,Northwind Games,0,67.1,60,6.1
+Star Arena,Puzzle,Mobile,2025,Hexa Interactive,0,40.1,,6.4
+Moss Island: Origins,Racing,Handheld,2017,Paperlantern,59.99,62.8,70,6.7
+Lunar Legends,Platformer,Handheld,2024,Gloomberry,19.99,15.3,49,5.4
+Echo Kingdom: Origins,Battle Royale,Handheld,2020,Gloomberry,0,166.6,64,5.8
+Crystal Tactics: Origins,RPG,Handheld,2015,Northwind Games,0,208.3,,10
+Iron Drift: Origins,Puzzle,Handheld,2025,Northwind Games,4.99,88.3,73,6.2
+Ember Kingdom II,Strategy,Mobile,2015,Bitfork Studios,0,108.2,80,8.2
+Ember Farm,Strategy,Console,2016,Bitfork Studios,69.99,69.4,,6.5
+Moss Party,Puzzle,Handheld,2019,Paperlantern,4.99,69.3,79,8.3
+Velvet Arena II,RPG,Handheld,2013,Bitfork Studios,69.99,138.7,81,8.3
+Moss Arena 3,Puzzle,PC,2024,Bitfork Studios,19.99,51.8,74,7.3
+Cloud Odyssey,Cozy Sim,Mobile,2025,Northwind Games,4.99,475.0,64,5.8
+Crystal Kingdom,Battle Royale,Mobile,2022,Northwind Games,39.99,392.6,61,4.8
+Turbo Drift,Shooter,PC,2012,Gloomberry,39.99,126.9,75,7.6
+Iron Quest,Battle Royale,Console,2016,Gloomberry,39.99,164.6,74,7.2
+Quantum Kingdom,Racing,Console,2022,Northwind Games,69.99,95.9,73,6.2
+Velvet Valley II,Shooter,Console,2016,Hexa Interactive,0,104.8,62,8.0
+Pixel Rush II,Cozy Sim,Handheld,2017,Northwind Games,59.99,80.3,77,7.1
+Lunar Outpost 3,RPG,Console,2016,Paperlantern,4.99,136.0,,8.0
+Pixel Party,Platformer,Console,2015,Gloomberry,69.99,25.4,54,6.9
+Ember Royale,Cozy Sim,PC,2019,Northwind Games,39.99,168.7,76,7.2
+Shadow Rush II,Racing,Console,2020,Hexa Interactive,4.99,47.2,61,5.8
+Pixel Arena II,Sports,PC,2015,Bitfork Studios,69.99,28.3,53,4.6
+Neon Party,Puzzle,Handheld,2013,Tiny Comet,59.99,77.2,83,7.9
+Star Island,Sports,Mobile,2020,Tiny Comet,59.99,133.3,69,7.3
+Cloud Quest II,Shooter,Mobile,2012,Paperlantern,9.99,277.9,80,8.6
+Turbo Island II,Sports,PC,2020,Gloomberry,4.99,,73,6.6
+Turbo Outpost: Origins,Sports,Mobile,2021,Northwind Games,0,119.1,81,8.0
+Neon Island: Origins,Shooter,Console,2024,Bitfork Studios,59.99,218.4,74,6.6
+Neon Farm 3,Battle Royale,Mobile,2021,Northwind Games,9.99,584.4,75,6.3
+Turbo Saga,Platformer,Mobile,2020,Tiny Comet,69.99,50.5,70,7.5
+Turbo Legends II,Strategy,Console,2017,Northwind Games,4.99,59.8,59,6.3
+Ember Party,Platformer,PC,2012,Northwind Games,39.99,61.2,66,7.3
+Star Legends 3,Shooter,Mobile,2022,Northwind Games,4.99,230.5,82,9.2
+Star Drift II,Shooter,Console,2017,Tiny Comet,9.99,235.7,62,7.2
+Echo Farm II,Shooter,Mobile,2020,Paperlantern,29.99,184.4,71,5.9
+Star Outpost,Sports,CONSOLE,2014,Tiny Comet,9.99,118.0,59,4.5
+Crystal Drift,Racing,Console,2013,Bitfork Studios,19.99,117.1,62,5.6
+Quantum Legends: Origins,Battle Royale,Mobile ,2023,Northwind Games,29.99,817.4,82,8.8
+Moss Odyssey 3,Battle Royale,Console,2017,Hexa Interactive,9.99,187.1,74,6.2
+Quantum Odyssey,Puzzle,Console,2025,Hexa Interactive,69.99,92.5,71,8.1
+Quantum Outpost 3,Racing,Mobile,2016,Paperlantern,39.99,61.3,61,5.1
+Shadow Island: Origins,Racing,Mobile,2025,Tiny Comet,19.99,38.3,75,7.3
+Velvet Farm: Origins,RPG,PC,2025,Bitfork Studios,19.99,380.7,97,9.3
+Lunar Kingdom,Battle Royale,Mobile,2017,Gloomberry,59.99,157.2,76,7.6
+Moss Quest,Strategy,PC,2025,Hexa Interactive,59.99,59.6,71,7.3
+Crystal Saga II,Puzzle,Console,2024,Bitfork Studios,69.99,90.7,83,8.1
+Quantum Drift: Origins,RPG,Mobile,2018,Tiny Comet,59.99,150.3,60,8.0
+Moss Outpost,Strategy,Handheld,2019,Northwind Games,29.99,94.0,83,9.5
+Frost Legends: Origins,Strategy,Handheld ,2021,Paperlantern,39.99,33.2,70,7.0
+Quantum Island,Puzzle,PC,2014,Bitfork Studios,39.99,41.0,60,5.0
+Velvet Quest: Origins,RPG,Mobile,2012,Hexa Interactive,19.99,161.7,74,6.4
+Shadow Royale: Origins,Shooter,Mobile,2019,Gloomberry,4.99,114.8,62,6.5
+Echo Outpost,Battle Royale,PC,2023,Tiny Comet,19.99,412.8,63,8.2
+Cloud Arena 3,Puzzle,Console,2018,Gloomberry,29.99,77.7,79,6.7
+Velvet Saga,Battle Royale,Mobile,2017,Gloomberry,39.99,190.2,81,8.6
+Quantum Tactics,Sports,PC,2025,Hexa Interactive,29.99,253.9,69,7.1
+Iron Rush,Battle Royale,Console,2021,Northwind Games,59.99,575.8,65,5.5
+Turbo Party,Puzzle,Console,2013,Bitfork Studios,69.99,29.8,58,5.8
+Quantum Tactics II,Shooter,Console,2022,Gloomberry,29.99,60.9,54,4.9
+Frost Rush 3,Shooter,Mobile,2025,Paperlantern,39.99,326.3,70,6.9
+Cloud Outpost,Strategy,Handheld,2024,Gloomberry,39.99,90.4,69,7.2
+Shadow Odyssey II,Strategy,Mobile,2024,Tiny Comet,4.99,142.5,77,6.7
+Star Royale II,Sports,PC,2019,Hexa Interactive,0,190.0,78,5.8
+Pixel Farm,Puzzle,PC,2014,Gloomberry,69.99,121.2,74,8.0
+Turbo Valley II,Cozy Sim,Console,2014,Tiny Comet,9.99,,71,6.6
+Turbo Odyssey,Battle Royale,PC,2022,Gloomberry,0,673.0,71,5.7
+Lunar Party,Platformer,PC,2017,Tiny Comet,19.99,144.5,83,7.2
+Cloud Quest 3,Puzzle,PC,2024,Bitfork Studios,0,52.0,71,6.4
+Star Quest 3,Racing,Mobile,2018,Northwind Games,29.99,11.9,57,4.6
+Lunar Rush,Racing,Mobile,2024,Bitfork Studios,0,110.3,74,9.5
+Echo Party: Origins,RPG,Console,2019,Tiny Comet,29.99,239.8,81,8.3
+Shadow Island 3,Shooter,Mobile,2022,Gloomberry,9.99,156.7,79,7.5
+Shadow Island,Battle Royale,Handheld,2023,Hexa Interactive,69.99,248.7,,6.5
+Lunar Quest,Battle Royale,Mobile,2022,Northwind Games,9.99,498.4,79,8.0
+Echo Drift II,Battle Royale,Console,2025,Bitfork Studios,29.99,1324.3,71,7.5
+Crystal Odyssey 3,Platformer,Handheld,2012,Bitfork Studios,39.99,66.6,73,8.1
+Velvet Legends: Origins,Shooter,PC,2023,Tiny Comet,39.99,221.6,74,7.8
+Pixel Royale: Origins,Sports,PC,2013,Tiny Comet,19.99,114.1,66,8.6
+Turbo Quest II,Strategy,PC,2013,Paperlantern,39.99,15.3,51,5.4
+Quantum Quest II,Shooter,Mobile,2022,Tiny Comet,4.99,266.2,76,7.4
+Iron Arena II,Cozy Sim,Handheld,2017,Northwind Games,29.99,86.3,67,7.0
+Frost Quest,Battle Royale,Mobile,2023,Bitfork Studios,19.99,1834.6,78,8.2
+Crystal Outpost 3,RPG,Handheld,2025,Gloomberry,69.99,262.2,72,6.6
+Iron Farm II,Puzzle,Mobile,2023,Paperlantern,9.99,29.2,65,6.1
+Shadow Saga,Cozy Sim,Console,2015,Gloomberry,19.99,305.6,98,9.4
+Lunar Royale II,Shooter,Mobile,2012,Tiny Comet,4.99,99.8,74,6.7
+Velvet Legends,Shooter,Handheld,2020,Hexa Interactive,0,136.5,60,7.2
+Moss Outpost 3,Platformer,Mobile,2012,Hexa Interactive,4.99,74.6,74,8.2
+Velvet Valley,Platformer,PC,2018,Northwind Games,69.99,69.6,81,7.0
+Velvet Saga II,Sports,Handheld,2022,Paperlantern,69.99,108.3,78,8.4
+Velvet Rush 3,Racing,Handheld,2025,Northwind Games,69.99,49.1,78,7.7
+Quantum Farm,Shooter,Handheld,2024,Bitfork Studios,39.99,302.5,91,10
+Pixel Outpost,Battle Royale,handheld,2018,Paperlantern,69.99,193.3,74,7.7
+Turbo Odyssey 3,Platformer,PC,2023,Northwind Games,9.99,95.8,78,9.0
+Velvet Party: Origins,Cozy Sim,Handheld,2021,Hexa Interactive,0,51.4,,6.3
+Star Royale,RPG,Mobile,2015,Gloomberry,0,202.8,72,6.6
+Moss Drift,Battle Royale,PC,2020,Northwind Games,0,179.4,,5.5
+Neon Party II,Cozy Sim,CONSOLE,2013,Hexa Interactive,39.99,20.8,62,5.4
+Frost Valley,Battle Royale,Mobile,2021,Paperlantern,19.99,452.7,71,5.7
+Pixel Island,Battle Royale,Handheld,2023,Paperlantern,39.99,1187.5,76,6.1
+Moss Arena,Sports,Handheld,2022,Gloomberry,9.99,28.6,48,3.5
+Lunar Outpost,Battle Royale,Mobile,2018,Bitfork Studios,9.99,295.1,86,8.9
+Crystal Quest 3,Puzzle,Mobile,2024,Paperlantern,59.99,48.5,65,6.4
+Turbo Rush,RPG,Mobile,2015,Paperlantern,29.99,197.1,80,9.7
+Echo Legends,Battle Royale,Console,2018,Gloomberry,59.99,173.9,70,7.2
+Frost Island,Racing,Handheld,2013,Bitfork Studios,39.99,288.9,82,10
+Velvet Kingdom,Strategy,Console,2024,Northwind Games,59.99,74.3,71,6.2
+Quantum Arena II,Sports,Mobile,2014,Hexa Interactive,4.99,49.3,53,6.2
+Echo Rush II,Battle Royale,Mobile,2018,Tiny Comet,0,152.3,60,4.9
+Star Arena: Origins,Sports,Mobile,2016,Gloomberry,9.99,212.7,85,8.4
+Moss Odyssey: Origins,Sports,Handheld,2025,Hexa Interactive,59.99,238.3,74,7.5
+Iron Legends 3,Puzzle,Console,2018,Paperlantern,29.99,89.9,80,8.8
+Echo Royale II,Cozy Sim,Mobile,2014,Paperlantern,9.99,37.6,70,8.0
+Lunar Party 3,Shooter,Console,2023,Northwind Games,19.99,282.0,65,5.8
+Pixel Odyssey,Platformer,Handheld,2015,Gloomberry,4.99,83.4,74,7.8
+Lunar Odyssey II,RPG,Mobile,2021,Gloomberry,69.99,162.3,72,7.3
+Frost Party II,Shooter,Handheld,2016,Northwind Games,29.99,143.9,85,9.1
+Neon Rush,Puzzle,Mobile,2018,Paperlantern,19.99,57.8,74,8.7
+Shadow Saga: Origins,Cozy Sim,Handheld,2014,Gloomberry,19.99,86.7,78,9.3
+Shadow Drift,Platformer,PC,2012,Northwind Games,59.99,123.8,82,9.4
+Echo Drift,RPG,Mobile,2022,Northwind Games,69.99,173.7,81,8.4
+Shadow Odyssey 3,Platformer,Console,2012,Tiny Comet,39.99,,86,7.9
+Shadow Odyssey,Puzzle,Console,2015,Northwind Games,0,72.5,71,7.5
+Cloud Arena,Shooter,Handheld,2021,Paperlantern,29.99,20.8,44,4.1
+Lunar Island II,Strategy,Console,2012,Northwind Games,9.99,63.9,,7.8
+Shadow Drift 3,Shooter,PC,2021,Paperlantern,39.99,714.3,79,6.1
+Neon Arena II,Platformer,Console,2024,Paperlantern,9.99,75.5,86,9.4
+Lunar Rush 3,Cozy Sim,Handheld,2022,Bitfork Studios,39.99,269.5,67,6.8
+Lunar Island: Origins,Racing,PC,2019,Bitfork Studios,29.99,29.4,56,5.4
+Velvet Drift II,Strategy,Console,2016,Paperlantern,69.99,146.9,76,7.3
+Cloud Tactics,Puzzle,Handheld,2017,Hexa Interactive,0,58.7,71,7.8
+Neon Drift II,Cozy Sim,Mobile,2014,Hexa Interactive,69.99,48.3,60,4.9
+Lunar Outpost: Origins,Shooter,Mobile,2013,Northwind Games,59.99,328.2,73,7.5
+Pixel Valley,Shooter,Mobile,2018,Gloomberry,9.99,71.5,68,8.0
+Turbo Valley: Origins,Racing,PC,2016,Northwind Games,39.99,121.6,65,6.4
+Neon Drift,Shooter,CONSOLE,2020,Bitfork Studios,4.99,189.3,72,6.2
+Velvet Quest,Strategy,PC,2024,Bitfork Studios,9.99,135.1,73,5.8
+Iron Drift,Platformer,PC,2012,Gloomberry,4.99,89.8,89,9.3
+Cloud Drift: Origins,Sports,PC,2013,Northwind Games,39.99,90.6,62,7.2
+Lunar Party II,Shooter,Handheld,2020,Tiny Comet,9.99,169.9,64,5.7
+Neon Farm: Origins,Shooter,Mobile,2013,Hexa Interactive,0,480.0,73,6.9
+Frost Party,Cozy Sim,Handheld,2021,Northwind Games,4.99,123.5,63,7.5
+Quantum Island: Origins,Racing,Handheld,2016,Bitfork Studios,9.99,204.9,72,7.9
+Star Quest: Origins,Cozy Sim,Console,2021,Tiny Comet,69.99,353.8,88,9.3
+Neon Outpost,RPG,Handheld,2015,Tiny Comet,39.99,218.8,72,6.8
+Quantum Outpost,Sports,Console,2023,Hexa Interactive,4.99,197.1,76,7.5
+Frost Arena,Platformer,Console,2012,Tiny Comet,29.99,251.3,92,9.1
+Lunar Tactics,RPG,Console,2012,Bitfork Studios,59.99,142.4,74,6.9
+Cloud Tactics 3,Racing,mobile,2018,Tiny Comet,29.99,106.5,70,7.8
+Iron Party 3,Puzzle,Handheld,2012,Northwind Games,19.99,67.8,87,9.1
+Iron Royale: Origins,Platformer,Console,2019,Gloomberry,69.99,121.4,76,9.0
+Lunar Legends 3,RPG,Console,2025,Northwind Games,9.99,81.1,53,4.2
+Crystal Odyssey,Battle Royale,PC,2018,Northwind Games,39.99,82.4,57,4.3
+Star Legends,Puzzle,PC,2016,Hexa Interactive,0,60.9,71,8.3
+Quantum Odyssey II,Puzzle,PC,2017,Tiny Comet,39.99,40.6,63,6.3
+Shadow Outpost: Origins,Racing,Console,2016,Northwind Games,69.99,93.0,66,6.6
+Lunar Kingdom II,Puzzle,PC,2025,Gloomberry,29.99,119.3,79,6.1
+Neon Saga,RPG,Handheld,2021,Paperlantern,39.99,274.1,69,4.8
+Moss Kingdom II,Racing,Handheld,2014,Paperlantern,29.99,170.8,84,7.9
+Pixel Island 3,Battle Royale,Handheld,2018,Tiny Comet,0,134.6,53,5.7
+Neon Drift: Origins,Racing,PC,2013,Paperlantern,4.99,107.4,72,6.4
+Moss Legends: Origins,Shooter,Console,2013,Tiny Comet,39.99,379.9,76,7.6
+Quantum Legends II,Racing,Mobile,2016,Tiny Comet,0,150.1,84,9.0
+Iron Kingdom,Battle Royale,PC,2018,Tiny Comet,4.99,271.2,90,9.4
+Quantum Arena 3,Platformer,Console,2019,Northwind Games,59.99,81.5,71,7.1
+Crystal Outpost,Cozy Sim,Mobile,2025,Gloomberry,4.99,528.5,71,7.3
+Echo Party,Cozy Sim,Mobile,2024,Hexa Interactive,19.99,342.8,84,10
+Lunar Farm: Origins,Battle Royale,Console,2021,Tiny Comet,59.99,361.9,79,7.0
+Turbo Quest,RPG,Mobile,2020,Hexa Interactive,4.99,1043.1,,9.4
+Echo Odyssey 3,Shooter,Handheld,2018,Hexa Interactive,4.99,264.1,72,7.4
+Shadow Legends,Battle Royale,Console,2017,Bitfork Studios,39.99,139.3,78,8.1
+Star Arena 3,Cozy Sim,Console,2024,Gloomberry,9.99,195.6,71,6.9
+Crystal Legends II,Strategy,Mobile,2023,Hexa Interactive,4.99,93.1,81,6.1
+Ember Arena,RPG,Console,2020,Paperlantern,59.99,328.0,72,7.8
+Pixel Outpost: Origins,Strategy,Console,2014,Northwind Games,4.99,174.3,76,7.4
+Lunar Royale 3,Battle Royale,PC,2022,Bitfork Studios,0,708.1,76,7.4
+Cloud Island,Racing,Mobile,2014,Bitfork Studios,19.99,43.6,72,6.8
+Echo Saga: Origins,Platformer,Console,2014,Northwind Games,19.99,37.0,59,5.9
+Crystal Legends 3,Sports,PC,2014,Paperlantern,29.99,248.8,72,6.9
+Crystal Island II,Strategy,Console,2012,Hexa Interactive,4.99,57.9,72,7.8
+Iron Party,Racing,Handheld,2014,Paperlantern,19.99,143.5,81,9.1
+Moss Rush: Origins,Cozy Sim,Mobile,2018,Bitfork Studios,69.99,146.9,88,8.8
+Crystal Party II,RPG,MOBILE,2025,Hexa Interactive,29.99,274.9,83,9.7
+Star Valley,Battle Royale,PC,2023,Northwind Games,59.99,978.3,76,7.6
+Shadow Quest: Origins,Puzzle,PC,2020,Gloomberry,39.99,75.2,65,7.0
+Star Tactics,RPG,PC,2024,Bitfork Studios,9.99,433.8,64,6.5
+Crystal Island,RPG,Handheld,2021,Tiny Comet,9.99,34.0,45,5.0
+Cloud Saga,Strategy,PC,2012,Tiny Comet,59.99,18.4,57,6.4
+Iron Tactics,Puzzle,Handheld,2012,Hexa Interactive,29.99,56.9,,6.6
+Echo Valley II,Puzzle,Handheld,2013,Hexa Interactive,19.99,83.3,61,5.2
+Iron Farm,Sports,Console,2016,Hexa Interactive,29.99,151.5,83,8.5
+Moss Valley,Puzzle,Mobile,2020,Paperlantern,9.99,41.1,68,5.8
+Iron Legends II,Sports,Mobile,2020,Tiny Comet,59.99,419.9,66,5.4
+Shadow Arena,Puzzle,Console,2016,Gloomberry,0,13.6,65,7.1
+Neon Quest II,Cozy Sim,Handheld,2012,Hexa Interactive,29.99,6.8,58,6.5
+Echo Odyssey II,Battle Royale,Mobile,2024,Paperlantern,69.99,1526.7,94,8.6
+Crystal Royale,Racing,Mobile,2023,Gloomberry,19.99,38.2,63,7.1
+Star Legends: Origins,Strategy,Handheld,2025,Northwind Games,29.99,276.2,78,8.7
+Turbo Party II,Cozy Sim,Handheld,2020,Paperlantern,0,29.7,73,6.8
+Frost Island: Origins,RPG,Mobile,2018,Gloomberry,9.99,377.8,88,8.4
+Cloud Farm II,Strategy,PC,2019,Bitfork Studios,69.99,70.2,61,6.5
+Shadow Quest,Platformer,Console,2013,Paperlantern,29.99,201.9,85,8.7
+Moss Island 3,RPG,Console,2023,Paperlantern,0,144.8,80,8.0
+Crystal Royale 3,Battle Royale,Console,2022,Hexa Interactive,39.99,382.2,,8.3
+Moss Party 3,Puzzle,Mobile,2017,Hexa Interactive,9.99,121.6,98,10
+Shadow Party II,Platformer,Mobile,2024,Gloomberry,0,35.1,58,6.4
+Velvet Farm,Sports,PC,2014,Northwind Games,69.99,105.2,85,8.6
+Quantum Party II,Battle Royale,Console,2021,Paperlantern,59.99,703.8,98,10
+Turbo Saga: Origins,Battle Royale,PC,2017,Northwind Games,29.99,156.3,68,7.4
+Pixel Saga II,RPG,PC,2024,Paperlantern,29.99,87.3,,7.3
+Turbo Arena II,Puzzle,Mobile,2017,Tiny Comet,0,130.1,,7.4
+Neon Rush 3,RPG,PC,2018,Northwind Games,59.99,118.2,70,7.7
+Turbo Kingdom,Battle Royale,Mobile,2018,Bitfork Studios,4.99,201.2,78,6.4
+Neon Royale II,Racing,PC,2014,Gloomberry,19.99,32.9,55,6.5
+Star Party,Cozy Sim,Handheld,2018,Northwind Games,69.99,96.9,66,6.7
+Ember Island,Platformer,Mobile,2019,Tiny Comet,39.99,39.9,59,7.8
+Shadow Party,Racing,mobile,2012,Paperlantern,19.99,79.4,58,5.8
+Crystal Quest II,Platformer,Console,2012,Gloomberry,29.99,201.2,87,9.9
+Moss Drift II,Racing,Mobile,2012,Paperlantern,29.99,79.7,72,7.1
+Frost Rush II,Racing,Mobile,2017,Northwind Games,69.99,83.3,77,7.3
+Crystal Legends,Puzzle,Handheld,2023,Tiny Comet,4.99,37.5,66,7.9
+Frost Quest II,RPG,PC,2018,Tiny Comet,9.99,198.7,57,5.8
+Pixel Legends,Cozy Sim,handheld,2022,Bitfork Studios,59.99,316.5,74,7.2
+Frost Saga,Puzzle,Mobile,2024,Gloomberry,19.99,206.7,94,10
+Ember Tactics: Origins,Sports,PC,2023,Bitfork Studios,59.99,214.5,77,7.2
+Shadow Farm 3,Shooter,PC,2016,Northwind Games,4.99,237.8,60,6.2
+Turbo Quest 3,Shooter,Mobile,2013,Northwind Games,69.99,524.7,79,8.4
+Iron Saga,Puzzle,PC,2014,Bitfork Studios,39.99,66.7,78,6.9
+Pixel Tactics II,Racing,Mobile,2016,Tiny Comet,39.99,81.2,71,6.3
+Ember Farm 3,Racing,Mobile,2014,Paperlantern,29.99,47.8,65,5.9
+Neon Farm II,Strategy,Handheld,2018,Gloomberry,4.99,37.0,57,5.2
+Cloud Farm: Origins,Platformer,Handheld,2017,Bitfork Studios,4.99,92.6,72,10
+Crystal Royale: Origins,Cozy Sim,PC,2020,Bitfork Studios,39.99,111.3,84,7.8
+Pixel Saga 3,Platformer,Mobile,2022,Hexa Interactive,0,57.3,75,7.1
+Shadow Kingdom II,Shooter,Mobile,2025,Tiny Comet,59.99,153.8,58,6.6
+Quantum Party,Strategy,PC,2012,Paperlantern,29.99,50.5,67,5.7
+Crystal Kingdom II,Racing,Handheld,2014,Northwind Games,69.99,88.8,73,8.2
+Quantum Saga,Sports,Handheld,2018,Gloomberry,19.99,288.9,73,7.5
+Moss Farm,Cozy Sim,Console,2022,Gloomberry,39.99,281.0,72,8.0
+Cloud Valley,Battle Royale,PC,2016,Hexa Interactive,69.99,98.7,78,8.2
+Ember Kingdom 3,Cozy Sim,Handheld,2019,Tiny Comet,4.99,140.2,69,8.8
+Echo Farm,RPG,PC,2017,Bitfork Studios,69.99,147.5,67,7.7
+Velvet Royale: Origins,Racing,handheld,2018,Tiny Comet,59.99,84.1,65,8.1
+Turbo Farm: Origins,Shooter,Mobile,2019,Bitfork Studios,29.99,31.8,56,4.6
+Ember Valley,Puzzle,Mobile,2012,Tiny Comet,69.99,87.4,85,9.5
+Pixel Outpost 3,Shooter,Console ,2016,Northwind Games,19.99,287.7,87,9.2
+Echo Island,Cozy Sim,PC,2025,Bitfork Studios,9.99,401.5,,8.2
+Cloud Odyssey 3,RPG,Console,2017,Northwind Games,59.99,122.9,64,6.4
+Frost Farm 3,Battle Royale,Console,2017,Tiny Comet,69.99,130.6,82,8.0
+Moss Drift 3,Battle Royale,PC,2019,Northwind Games,4.99,213.2,61,7.1
+Lunar Island,Puzzle,Mobile,2016,Bitfork Studios,69.99,,65,8.0
+Crystal Tactics,Sports,Console,2024,Tiny Comet,59.99,192.5,73,7.9
+Frost Outpost: Origins,Strategy,Console,2021,Tiny Comet,69.99,31.4,58,8.4
+Neon Valley II,Racing,Mobile,2024,Bitfork Studios,0,69.2,56,6.5
+Shadow Quest 3,RPG,CONSOLE,2025,Northwind Games,69.99,557.2,81,6.7
+Lunar Legends II,Battle Royale,Console,2018,Gloomberry,29.99,67.7,53,4.3
+Neon Arena 3,Sports,Mobile,2024,Bitfork Studios,9.99,177.1,74,8.8
+Lunar Arena,Shooter,PC,2019,Gloomberry,39.99,209.8,89,8.0
+Neon Legends,Platformer,Handheld,2015,Hexa Interactive,9.99,124.0,64,7.2
+Moss Farm 3,Cozy Sim,PC,2020,Northwind Games,59.99,229.9,71,6.6
+Velvet Odyssey,Cozy Sim,Console,2017,Paperlantern,69.99,122.4,76,8.8
+Ember Party: Origins,Puzzle,Handheld,2014,Hexa Interactive,29.99,95.5,83,8.6
+Moss Saga 3,RPG,Mobile,2019,Paperlantern,19.99,98.6,55,6.6
+Frost Rush,RPG,handheld,2017,Tiny Comet,9.99,111.3,71,5.8
+Velvet Outpost 3,Strategy,Handheld,2012,Tiny Comet,39.99,64.8,79,7.6
+Pixel Rush 3,Strategy,Console,2017,Gloomberry,19.99,128.8,,8.5
+Frost Tactics: Origins,Sports,Console,2017,Northwind Games,0,256.9,65,7.1
+Ember Island: Origins,Strategy,PC,2018,Bitfork Studios,0,85.9,78,9.1
+Cloud Rush 3,Platformer,PC,2017,Tiny Comet,69.99,104.6,73,7.5
+Quantum Arena,Shooter,Console,2025,Gloomberry,29.99,81.7,63,7.2
+Turbo Royale 3,RPG,Handheld,2022,Gloomberry,69.99,248.3,84,9.1
+Lunar Farm,Racing,Mobile,2019,Bitfork Studios,4.99,36.3,58,4.5
+Neon Royale 3,Platformer,Handheld,2015,Bitfork Studios,0,62.7,76,7.3
+Ember Legends 3,Shooter,Handheld,2022,Northwind Games,69.99,221.5,65,5.7
+Quantum Drift 3,Racing,Handheld,2018,Northwind Games,29.99,18.5,53,4.3
+Ember Rush,Platformer,Handheld,2013,Tiny Comet,0,78.2,63,6.7
+Frost Farm,RPG,PC,2017,Tiny Comet,19.99,210.9,81,7.8
+Turbo Outpost,Battle Royale,PC,2017,Paperlantern,9.99,218.8,73,7.6
+Echo Arena 3,Strategy,handheld,2015,Bitfork Studios,59.99,90.8,72,8.5
+Star Farm II,Battle Royale,PC,2020,Hexa Interactive,59.99,199.2,62,7.1
+Neon Tactics II,Racing,Console,2022,Gloomberry,19.99,123.2,77,7.7
+Pixel Odyssey 3,Cozy Sim,PC,2021,Northwind Games,9.99,14.2,48,5.2
+Cloud Valley II,Platformer,PC,2019,Gloomberry,9.99,26.5,65,7.5
+Iron Island 3,Battle Royale,Console,2025,Tiny Comet,0,2450.9,75,8.5
+Quantum Rush: Origins,Battle Royale,Console,2023,Northwind Games,19.99,466.8,63,5.7
+Ember Saga,Racing,Mobile,2014,Northwind Games,4.99,107.5,73,7.1
+Echo Island II,Sports,Handheld,2016,Paperlantern,29.99,171.8,79,7.2
+Ember Odyssey,Platformer,Mobile,2022,Northwind Games,29.99,120.3,77,7.1
+Crystal Rush,Racing,Console,2021,Tiny Comet,9.99,193.4,95,8.8
+Shadow Tactics 3,RPG,Handheld,2015,Hexa Interactive,39.99,174.4,,7.8
+Star Odyssey 3,Platformer,Mobile,2012,Tiny Comet,9.99,110.9,69,6.4
+Moss Farm II,Strategy,Mobile,2013,Gloomberry,4.99,25.4,67,6.0
+Moss Valley II,Platformer,PC,2012,Paperlantern,59.99,384.7,87,8.4
+Star Kingdom 3,Cozy Sim,Console,2014,Northwind Games,4.99,19.2,58,6.6
+Cloud Drift II,RPG,PC,2020,Paperlantern,4.99,159.6,83,8.0
+Crystal Arena,Puzzle,Handheld,2021,Northwind Games,19.99,48.7,79,8.9
+Iron Rush: Origins,Battle Royale,Mobile,2024,Paperlantern,9.99,651.6,71,7.2
+Quantum Kingdom II,Cozy Sim,PC,2014,Gloomberry,4.99,43.8,72,6.5
+Frost Royale 3,Platformer,Handheld,2012,Tiny Comet,59.99,86.2,69,7.1
+Turbo Rush: Origins,Sports,Handheld,2019,Paperlantern,29.99,197.4,,6.6
+Iron Odyssey,Cozy Sim,Mobile,2017,Bitfork Studios,19.99,23.6,47,3.9
+Star Kingdom: Origins,Shooter,Console,2024,Hexa Interactive,0,335.6,73,7.8
+Velvet Island II,Puzzle,PC,2015,Tiny Comet,4.99,55.4,74,7.8
+Echo Valley,Strategy,Handheld,2013,Paperlantern,0,54.4,79,7.7
+Lunar Tactics II,Puzzle,PC,2025,Bitfork Studios,39.99,51.7,64,6.5
+Turbo Island,Platformer,Console ,2022,Paperlantern,0,64.5,62,5.3
+Shadow Drift II,Strategy,Handheld,2012,Bitfork Studios,29.99,110.8,83,8.1
+Lunar Odyssey,Shooter,Console,2025,Northwind Games,59.99,182.1,60,4.9
+Ember Legends,Battle Royale,PC,2016,Gloomberry,29.99,76.0,70,8.6
+Lunar Outpost II,Puzzle,PC,2014,Tiny Comet,9.99,35.8,,7.6
+Turbo Island 3,Racing,Handheld,2025,Bitfork Studios,29.99,31.5,64,6.1
+Crystal Kingdom: Origins,RPG,PC,2013,Bitfork Studios,39.99,242.1,85,9.7
+Moss Tactics,Platformer,Handheld,2022,Hexa Interactive,29.99,65.0,69,7.3
+Moss Tactics: Origins,Cozy Sim,PC,2020,Gloomberry,69.99,69.8,69,5.1
+Echo Drift 3,Shooter,Mobile,2014,Tiny Comet,59.99,145.4,68,8.2
+Quantum Tactics: Origins,Racing,Mobile,2015,Hexa Interactive,39.99,189.0,82,6.8
+Turbo Outpost 3,Strategy,Console,2013,Bitfork Studios,0,94.0,73,7.2
+Echo Odyssey,Racing,Handheld,2022,Paperlantern,19.99,139.3,83,8.3
+Ember Saga: Origins,Platformer,PC,2015,Gloomberry,39.99,520.1,85,8.0
+Echo Royale: Origins,Sports,Mobile,2020,Tiny Comet,69.99,144.5,65,5.6
+Pixel Royale II,Sports,PC,2019,Bitfork Studios,4.99,257.2,66,7.3
+Moss Quest: Origins,Puzzle,Console,2018,Northwind Games,29.99,77.2,88,9.2
+Turbo Rush II,Sports,Handheld,2022,Paperlantern,59.99,627.9,93,9.1
+Shadow Royale II,Battle Royale,Handheld,2020,Tiny Comet,0,552.3,65,6.9
+Velvet Quest II,Sports,Mobile,2023,Paperlantern,29.99,183.6,75,7.2
+Cloud Royale,Strategy,Handheld,2023,Gloomberry,29.99,140.0,94,10
+Cloud Kingdom,RPG,Console,2024,Bitfork Studios,9.99,163.3,72,7.0
+Crystal Quest,Puzzle,Handheld,2013,Hexa Interactive,69.99,35.6,78,7.7
+Shadow Outpost II,Platformer,Console,2012,Paperlantern,0,105.5,,6.9
+Star Outpost: Origins,Cozy Sim,Console,2024,Northwind Games,4.99,577.5,85,7.9
+Echo Legends II,Strategy,Handheld,2014,Tiny Comet,59.99,54.5,88,6.7
+Pixel Legends II,RPG,Mobile,2015,Northwind Games,0,57.6,,5.0
+Frost Saga II,RPG,PC,2018,Tiny Comet,59.99,120.1,82,7.6
+Crystal Farm,Sports,Mobile,2018,Northwind Games,39.99,356.6,83,8.7
+Turbo Quest: Origins,RPG,Handheld,2012,Tiny Comet,39.99,291.5,76,8.4
+Echo Kingdom 3,Sports,Console,2017,Bitfork Studios,69.99,195.5,82,8.1
+Star Quest,Shooter,Handheld,2020,Tiny Comet,39.99,56.9,51,6.5
+Shadow Valley,Sports,Handheld,2020,Hexa Interactive,9.99,109.1,65,7.5
+Star Drift 3,Sports,Mobile,2015,Tiny Comet,69.99,135.9,69,7.1
+Crystal Arena 3,Cozy Sim,mobile,2023,Tiny Comet,0,114.1,74,7.0
+Quantum Legends,Sports,Mobile,2012,Gloomberry,29.99,133.4,72,6.3
+Turbo Outpost II,Platformer,Mobile,2021,Bitfork Studios,59.99,40.5,71,6.4
+Moss Farm: Origins,RPG,Handheld,2021,Hexa Interactive,59.99,288.1,81,8.0
+Shadow Tactics II,Racing,HANDHELD,2019,Hexa Interactive,69.99,187.5,86,8.5
+Neon Odyssey,Shooter,PC,2013,Paperlantern,59.99,406.9,89,9.9
+Shadow Outpost,Strategy,PC,2018,Tiny Comet,0,79.4,80,8.7
+Lunar Saga: Origins,Battle Royale,Mobile,2016,Hexa Interactive,0,79.9,63,6.5
+Iron Party II,Puzzle,Mobile,2023,Gloomberry,9.99,67.8,62,6.7
+Cloud Rush II,Shooter,Mobile,2025,Paperlantern,29.99,86.6,60,6.9
+Iron Saga: Origins,Cozy Sim,PC,2020,Tiny Comet,39.99,95.5,63,6.8
+Pixel Quest,RPG,Handheld,2012,Tiny Comet,9.99,205.5,71,6.6
+Star Drift,Racing,PC,2023,Bitfork Studios,9.99,103.1,80,7.8
+Moss Kingdom: Origins,Cozy Sim,Mobile,2025,Hexa Interactive,19.99,429.1,77,5.6
+Iron Arena,Platformer,PC,2014,Gloomberry,69.99,65.7,79,7.9
+Lunar Saga II,RPG,PC,2012,Paperlantern,4.99,191.6,82,8.2
+Cloud Party 3,RPG,Console,2024,Hexa Interactive,69.99,12.4,43,4.6
+Iron Odyssey II,Puzzle,Handheld,2016,Bitfork Studios,19.99,103.6,87,7.5
+Echo Saga,Sports,Handheld,2015,Northwind Games,59.99,226.9,68,4.8
+Iron Tactics 3,Battle Royale,Handheld,2017,Gloomberry,29.99,108.9,65,6.5
+Turbo Saga 3,Shooter,Handheld,2015,Northwind Games,4.99,727.8,96,7.9
+Cloud Legends 3,Cozy Sim,Console,2018,Northwind Games,59.99,126.9,82,8.5
+Frost Rush: Origins,Puzzle,Console,2025,Tiny Comet,69.99,17.2,51,5.2
+Moss Valley 3,Battle Royale,Console,2025,Gloomberry,4.99,1773.4,85,9.0
+Turbo Farm,Strategy,Mobile,2025,Northwind Games,39.99,72.3,80,8.9
+Turbo Drift 3,Sports,Mobile,2016,Tiny Comet,59.99,119.0,69,6.8
+Turbo Kingdom: Origins,Cozy Sim,Mobile ,2023,Bitfork Studios,9.99,139.2,74,6.0
+Cloud Saga: Origins,RPG,Console,2016,Northwind Games,4.99,212.5,66,4.1
+Cloud Farm 3,RPG,PC,2016,Gloomberry,39.99,184.8,71,6.0
+Velvet Island,RPG,Console,2013,Hexa Interactive,19.99,174.0,67,6.8
+Crystal Royale II,Sports,Handheld,2016,Paperlantern,4.99,64.5,53,6.1
+Cloud Party,Shooter,Console,2016,Tiny Comet,9.99,102.3,,5.9
+Moss Rush II,Cozy Sim,mobile,2024,Paperlantern,19.99,628.5,,8.4
+Neon Quest,Sports,PC,2015,Northwind Games,39.99,145.0,85,8.8
+Ember Drift,Platformer,Console,2016,Northwind Games,19.99,166.1,80,8.4
+Ember Legends II,Puzzle,Console,2016,Gloomberry,0,87.8,92,8.6
+Crystal Drift 3,Strategy,Mobile ,2023,Bitfork Studios,19.99,101.6,56,4.5
+Neon Odyssey II,Shooter,Mobile,2020,Paperlantern,19.99,190.4,72,6.2
+Echo Royale,Battle Royale,Mobile,2019,Hexa Interactive,39.99,184.0,70,7.3
+Echo Quest,Racing,PC,2018,Gloomberry,69.99,152.9,75,7.7
+Crystal Rush: Origins,Puzzle,Handheld,2024,Paperlantern,19.99,47.8,59,6.0
+Crystal Kingdom 3,Strategy,Handheld,2012,Gloomberry,59.99,46.0,75,8.1
+Shadow Legends: Origins,Strategy,PC,2025,Hexa Interactive,59.99,38.6,51,4.4
+Pixel Legends 3,Sports,Mobile,2014,Paperlantern,69.99,54.8,65,6.3
+Velvet Tactics 3,Racing,Console,2015,Paperlantern,19.99,55.4,,8.7
+Star Valley II,RPG,Mobile,2019,Paperlantern,39.99,80.2,71,7.0
+Quantum Odyssey: Origins,Shooter,Console,2022,Tiny Comet,19.99,55.1,55,5.2
+Frost Farm: Origins,Cozy Sim,Console,2025,Tiny Comet,69.99,-78.7,35,2.6
+Cloud Farm,Platformer,Console,2014,Northwind Games,29.99,32.6,53,5.6
+Moss Kingdom 3,RPG,Mobile,2018,Tiny Comet,19.99,215.4,65,6.4
+Moss Island,Shooter,PC,2019,Tiny Comet,69.99,580.4,75,7.8
+Neon Kingdom,Shooter,Mobile,2012,Bitfork Studios,59.99,39.0,50,3.5
+Turbo Rush 3,Sports,PC,2012,Gloomberry,59.99,351.6,77,7.9
+Frost Arena II,Cozy Sim,Handheld,2023,Paperlantern,0,398.6,84,8.5
+Neon Quest: Origins,Sports,Handheld,2020,Tiny Comet,9.99,,74,7.3
+Iron Legends: Origins,Strategy,Handheld,2019,Bitfork Studios,19.99,94.1,70,6.4
+Iron Valley 3,Shooter,PC ,2015,Bitfork Studios,0,365.3,76,7.7
+Frost Saga 3,Sports,Handheld,2022,Northwind Games,29.99,248.0,77,8.9
+Quantum Saga 3,Battle Royale,Mobile,2022,Northwind Games,19.99,948.6,70,7.6
+Pixel Arena: Origins,Puzzle,console,2024,Bitfork Studios,29.99,84.6,,8.1
+Iron Rush II,Shooter,PC,2013,Tiny Comet,69.99,165.6,70,6.5
+Echo Rush 3,Cozy Sim,PC,2013,Hexa Interactive,69.99,34.5,71,6.8
+Iron Kingdom II,Cozy Sim,Handheld,2012,Hexa Interactive,29.99,23.6,,7.2
+Pixel Island: Origins,Shooter,PC,2019,Gloomberry,9.99,195.8,,6.7
+Turbo Arena,Platformer,PC,2021,Hexa Interactive,69.99,31.0,67,5.5
+Turbo Drift II,Shooter,Console,2024,Tiny Comet,0,155.5,69,6.3
+Neon Island 3,Puzzle,Mobile,2013,Tiny Comet,59.99,33.5,62,5.0
+Echo Legends: Origins,RPG,Mobile,2020,Bitfork Studios,69.99,255.0,81,9.5
+Cloud Legends,Cozy Sim,Console,2019,Hexa Interactive,4.99,85.8,69,8.0
+Velvet Tactics: Origins,Shooter,Handheld,2025,Gloomberry,4.99,304.1,62,6.1
+Star Outpost 3,Puzzle,MOBILE,2023,Gloomberry,69.99,78.5,71,6.2
+Shadow Valley: Origins,Cozy Sim,Mobile,2023,Hexa Interactive,0,146.8,68,7.0
+Cloud Island II,Shooter,Mobile,2017,Bitfork Studios,39.99,248.0,70,7.7
+Crystal Rush II,Racing,Console,2014,Bitfork Studios,19.99,121.0,80,8.5
+Shadow Farm II,Puzzle,Handheld,2017,Tiny Comet,19.99,19.0,52,3.9
+Echo Arena,Shooter,Console,2023,Paperlantern,0,244.6,83,7.8
+Pixel Kingdom 3,RPG,Handheld,2021,Bitfork Studios,19.99,280.1,77,7.3
+Ember Quest 3,Battle Royale,Handheld,2016,Northwind Games,0,62.2,62,5.9
+Neon Royale,Sports,mobile,2024,Gloomberry,29.99,26.7,51,7.0
+Velvet Royale II,Strategy,Console,2022,Northwind Games,69.99,92.6,,7.7
+Lunar Island 3,Platformer,Handheld,2016,Bitfork Studios,29.99,95.8,80,8.1
+Quantum Quest 3,Strategy,Mobile,2019,Hexa Interactive,0,193.8,92,9.1
+Ember Tactics,Racing,Handheld,2013,Paperlantern,19.99,109.7,65,6.0
+Cloud Party: Origins,RPG,PC,2024,Gloomberry,19.99,97.8,59,5.7
+Star Rush 3,Racing,Mobile,2018,Tiny Comet,9.99,95.6,79,7.2
+Lunar Valley II,Puzzle,Console,2024,Northwind Games,9.99,41.6,67,5.8
+Velvet Legends II,Cozy Sim,Console ,2023,Hexa Interactive,0,623.0,75,7.2
+Moss Drift: Origins,Puzzle,Console,2017,Paperlantern,19.99,33.7,65,6.8
+Turbo Odyssey II,Battle Royale,PC,2020,Gloomberry,59.99,382.6,67,6.0
+Velvet Kingdom 3,Sports,Console,2022,Northwind Games,9.99,118.1,79,8.7
+Star Tactics II,Sports,PC,2016,Paperlantern,29.99,43.8,52,6.1
+Star Farm,Shooter,Mobile,2016,Gloomberry,4.99,218.9,84,7.4
+Pixel Royale,Shooter,Handheld,2025,Tiny Comet,0,177.1,76,7.4
+Crystal Farm: Origins,Platformer,Mobile,2016,Paperlantern,4.99,40.3,73,6.6
+Lunar Kingdom 3,Shooter,Console,2015,Bitfork Studios,0,,81,8.4
+Ember Royale 3,Strategy,Handheld,2019,Bitfork Studios,9.99,42.3,59,5.4
+Frost Kingdom,Cozy Sim,Mobile,2020,Bitfork Studios,29.99,26.8,51,4.5
+Lunar Royale: Origins,Racing,Handheld,2022,Northwind Games,29.99,61.0,76,8.5
+Quantum Royale: Origins,Shooter,PC,2022,Tiny Comet,9.99,108.7,61,6.4
+Pixel Drift,Battle Royale,PC,2016,Bitfork Studios,9.99,164.2,71,7.0
+Iron Outpost,Puzzle,Console,2017,Gloomberry,19.99,7.3,47,4.1
+Pixel Odyssey II,Platformer,Console,2019,Bitfork Studios,59.99,164.0,88,10
+Neon Farm,Battle Royale,PC,2018,Tiny Comet,19.99,169.0,61,6.2
+Quantum Rush 3,Battle Royale,PC,2020,Northwind Games,59.99,315.6,70,8.2
+Cloud Drift,Puzzle,PC,2021,Paperlantern,19.99,46.9,68,4.7
+Neon Valley: Origins,Battle Royale,PC,2023,Paperlantern,39.99,1268.9,81,6.8
+Frost Royale,Puzzle,PC,2021,Hexa Interactive,69.99,34.0,61,6.5
+Echo Kingdom II,Shooter,Mobile,2022,Paperlantern,29.99,72.2,66,7.0
+Star Tactics 3,Sports,Console,2022,Bitfork Studios,19.99,1049.8,81,7.3
+Cloud Valley 3,RPG,Console,2015,Paperlantern,19.99,219.8,90,9.1
+Frost Party 3,Racing,Mobile,2014,Bitfork Studios,9.99,85.3,78,7.2
+Cloud Royale: Origins,RPG,Handheld,2016,Northwind Games,19.99,175.0,77,9.5
+Iron Odyssey 3,Strategy,Mobile ,2012,Paperlantern,4.99,47.6,64,5.7
+Frost Odyssey,Cozy Sim,PC,2022,Paperlantern,69.99,79.4,58,6.4
+Pixel Party 3,Platformer,Mobile,2020,Paperlantern,9.99,150.0,,8.6
+Cloud Arena II,Puzzle,PC,2025,Tiny Comet,0,123.0,98,9.6
+Lunar Royale,Shooter,Handheld,2018,Paperlantern,19.99,374.1,72,5.8
+Shadow Quest II,Puzzle,PC,2015,Tiny Comet,69.99,59.6,75,6.6
+Cloud Royale 3,Platformer,PC,2019,Bitfork Studios,19.99,76.5,85,7.0
+Iron Kingdom: Origins,Cozy Sim,Console,2015,Gloomberry,4.99,35.8,67,7.5
+Pixel Odyssey: Origins,Sports,Console,2019,Northwind Games,19.99,150.3,80,7.2
+Quantum Rush,Battle Royale,Handheld,2021,Bitfork Studios,69.99,633.9,62,5.5
+Crystal Tactics 3,Sports,PC,2019,Gloomberry,29.99,107.8,64,6.9
+Velvet Legends 3,Puzzle,Handheld,2016,Tiny Comet,4.99,47.5,78,7.0
+Cloud Royale II,Puzzle,PC,2013,Paperlantern,69.99,,71,7.8
+Shadow Legends II,Battle Royale,Console,2025,Northwind Games,59.99,613.3,72,6.4
+Quantum Royale 3,Platformer,PC,2015,Hexa Interactive,4.99,100.2,,7.2
+Neon Island II,Puzzle,PC,2013,Gloomberry,59.99,11.7,55,4.4
+Turbo Kingdom 3,Sports,Mobile,2024,Paperlantern,19.99,299.0,77,9.7
+Shadow Valley II,Shooter,Console,2015,Hexa Interactive,0,144.3,63,6.3
+Moss Party: Origins,Racing,Console,2023,Northwind Games,19.99,70.1,69,7.8
+Frost Kingdom 3,Platformer,PC,2021,Gloomberry,59.99,61.2,,6.1
+Quantum Farm: Origins,RPG,Console,2012,Hexa Interactive,69.99,127.3,65,5.4
+Moss Royale 3,Battle Royale,Handheld,2022,Bitfork Studios,39.99,633.0,79,8.1
+Echo Island 3,Sports,Console,2013,Hexa Interactive,4.99,116.5,,5.6
+Iron Kingdom 3,RPG,Handheld,2016,Bitfork Studios,4.99,184.9,76,8.0
+Frost Drift: Origins,RPG,Handheld,2012,Hexa Interactive,4.99,149.3,92,10
+Echo Rush: Origins,Puzzle,MOBILE,2022,Tiny Comet,69.99,88.4,64,6.8
+Velvet Rush II,Puzzle,PC,2023,Hexa Interactive,69.99,52.3,79,6.6
+Iron Valley II,Puzzle,Console,2024,Hexa Interactive,29.99,150.0,80,9.3
+Star Kingdom II,Strategy,Handheld,2014,Northwind Games,9.99,76.1,64,5.1
+Frost Arena: Origins,Racing,Console,2013,Tiny Comet,59.99,126.0,69,7.9
+Lunar Quest II,Cozy Sim,Console,2018,Tiny Comet,9.99,154.9,90,9.7
+Velvet Drift,RPG,Handheld,2020,Gloomberry,59.99,213.4,72,8.4
+Pixel Valley 3,Platformer,Handheld,2023,Bitfork Studios,29.99,83.2,91,8.9
+Pixel Arena 3,Platformer,PC,2025,Gloomberry,69.99,58.7,,7.5
+Echo Outpost 3,Battle Royale,PC,2018,Northwind Games,9.99,177.6,77,9.4
+Lunar Odyssey: Origins,Racing,Mobile,2025,Gloomberry,39.99,58.7,85,8.2
+Velvet Royale 3,Battle Royale,Mobile,2016,Northwind Games,39.99,199.2,86,8.0
+Iron Arena: Origins,RPG,Mobile,2024,Tiny Comet,0,191.8,76,9.6
+Turbo Odyssey: Origins,RPG,Handheld,2021,Bitfork Studios,59.99,367.7,93,9.6
+Cloud Tactics: Origins,Platformer,Console,2020,Bitfork Studios,39.99,89.3,85,8.6
+Ember Rush II,Strategy,Console,2018,Paperlantern,9.99,38.9,67,6.2
+Pixel Saga,Strategy,Mobile,2016,Bitfork Studios,4.99,131.1,79,7.5
+Turbo Valley 3,Shooter,PC,2015,Gloomberry,29.99,206.2,72,7.6
+Echo Quest II,Platformer,Handheld,2019,Tiny Comet,69.99,43.0,72,7.6
+Turbo Island: Origins,Racing,PC,2019,Hexa Interactive,19.99,33.3,52,5.6
+Iron Rush 3,Platformer,PC,2022,Paperlantern,4.99,24.9,67,7.7
+Quantum Valley 3,Sports,PC,2023,Northwind Games,19.99,207.2,88,8.6
+Ember Arena 3,Racing,PC,2012,Bitfork Studios,4.99,,78,7.9
+Turbo Legends: Origins,Shooter,Handheld,2013,Northwind Games,39.99,91.0,64,6.3
+Ember Drift II,Strategy,Console,2018,Northwind Games,69.99,67.2,76,7.6
+Moss Royale II,Cozy Sim,PC,2012,Hexa Interactive,29.99,24.9,59,8.3
+Turbo Royale II,Shooter,Mobile,2017,Gloomberry,19.99,566.5,82,6.8
+Quantum Odyssey 3,Racing,Console ,2014,Tiny Comet,39.99,205.4,66,7.0
+Lunar Tactics 3,Racing,Mobile,2018,Northwind Games,69.99,68.0,75,8.2
+Turbo Tactics 3,Racing,PC,2018,Northwind Games,4.99,116.9,85,7.2
+Velvet Odyssey: Origins,Battle Royale,Console,2017,Gloomberry,0,71.3,49,4.2
+Star Rush: Origins,Battle Royale,Handheld,2016,Bitfork Studios,4.99,77.5,77,8.1
+Quantum Party: Origins,Battle Royale,Console,2016,Tiny Comet,39.99,200.5,98,9.0
+Echo Kingdom,Sports,Console,2018,Paperlantern,19.99,274.3,81,7.3
+Cloud Island 3,Shooter,Handheld,2022,Paperlantern,69.99,344.8,,8.4
+Moss Odyssey II,Puzzle,Mobile,2018,Hexa Interactive,9.99,62.3,84,10.0
+Neon Island,Racing,Mobile ,2016,Bitfork Studios,29.99,75.0,79,9.7
+Shadow Farm: Origins,RPG,Handheld,2012,Northwind Games,69.99,127.0,75,5.5
+Crystal Saga,Racing,Console,2018,Bitfork Studios,39.99,24.7,70,7.0
+Velvet Island 3,Shooter,Mobile,2016,Northwind Games,9.99,215.2,,8.7
+Shadow Tactics: Origins,Sports,Mobile,2019,Paperlantern,39.99,103.7,72,6.9
+Shadow Valley 3,Sports,PC,2012,Paperlantern,29.99,150.4,76,6.5
+Ember Valley: Origins,Battle Royale,Console,2023,Tiny Comet,4.99,1096.5,90,9.9
+Star Legends II,Puzzle,Handheld,2012,Gloomberry,29.99,57.4,92,10
+Echo Tactics,Strategy,Mobile,2015,Tiny Comet,39.99,72.3,79,8.3
+Lunar Drift: Origins,RPG,PC,2018,Hexa Interactive,29.99,206.1,72,7.4
+Turbo Legends,Platformer,Console,2016,Gloomberry,19.99,226.4,98,9.4
+Moss Valley: Origins,Sports,Mobile,2015,Northwind Games,39.99,123.7,58,4.8
+Moss Rush,Racing,Mobile,2022,Tiny Comet,0,84.4,75,6.0
+Pixel Outpost II,Battle Royale,Console,2022,Tiny Comet,0,397.3,71,6.7
+Star Odyssey: Origins,Cozy Sim,Console,2015,Gloomberry,69.99,23.1,,7.1
+Crystal Party 3,Battle Royale,Handheld,2019,Tiny Comet,59.99,203.0,69,6.4
+Neon Legends II,RPG,Console,2025,Paperlantern,9.99,363.8,75,8.0
+Echo Arena II,Platformer,Handheld,2023,Hexa Interactive,69.99,95.6,73,6.9
+Echo Tactics: Origins,Racing,Console,2017,Paperlantern,4.99,154.8,89,8.3
+Frost Drift,Racing,Mobile,2020,Bitfork Studios,39.99,77.8,82,9.0
+Frost Royale: Origins,Platformer,Handheld,2013,Tiny Comet,4.99,304.9,82,7.0
+Turbo Party 3,Battle Royale,Handheld,2022,Hexa Interactive,29.99,1625.8,98,9.1
+Moss Saga,Platformer,Console,2018,Northwind Games,29.99,181.1,74,6.1
+Neon Rush: Origins,Puzzle,Mobile,2017,Bitfork Studios,9.99,37.1,64,6.5
+Velvet Kingdom II,Sports,Handheld,2022,Bitfork Studios,59.99,,79,8.7
+Echo Valley 3,Battle Royale,Handheld,2021,Hexa Interactive,29.99,696.0,74,7.7
+Shadow Rush 3,Strategy,Handheld,2018,Northwind Games,59.99,123.9,,9.1
+Ember Party II,Battle Royale,Console,2020,Gloomberry,4.99,292.5,71,6.6
+Crystal Saga: Origins,Cozy Sim,Handheld,2013,Tiny Comet,69.99,29.8,74,8.9
+Lunar Farm II,Strategy,Handheld,2017,Bitfork Studios,9.99,73.6,72,5.6
+Pixel Quest 3,Racing,Mobile,2019,Northwind Games,29.99,39.0,76,7.8
+Pixel Valley II,Cozy Sim,PC,2022,Bitfork Studios,4.99,118.1,70,6.5
+Velvet Farm II,Puzzle,PC,2012,Northwind Games,19.99,59.9,58,6.4
+Star Party 3,Strategy,PC,2024,Tiny Comet,59.99,145.4,76,6.7
+Quantum Outpost: Origins,RPG,PC,2015,Paperlantern,59.99,107.1,81,8.4
+Cloud Valley: Origins,Battle Royale,Mobile,2024,Gloomberry,9.99,1828.0,86,8.1
+Ember Party 3,Platformer,Console,2014,Paperlantern,19.99,201.1,83,7.4
+Frost Odyssey 3,Puzzle,PC,2012,Bitfork Studios,69.99,66.9,79,8.0
+Pixel Rush,Sports,Mobile,2013,Bitfork Studios,39.99,102.7,75,7.8
+Echo Party 3,Shooter,Console,2022,Hexa Interactive,0,118.4,70,6.2
+Iron Outpost 3,Sports,Handheld,2016,Northwind Games,19.99,156.4,85,8.3
+Neon Saga 3,Sports,PC,2025,Paperlantern,4.99,137.9,66,6.7
+Cloud Outpost: Origins,Strategy,PC,2016,Tiny Comet,29.99,75.1,74,7.5
